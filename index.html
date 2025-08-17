@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Members</title>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-content">
+        <a href="#">
+          <img src="img/l1.png" alt="Company Logo">
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#intro">Intro</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Filters -->
+    <section class="filters" data-aos="fade-up" aria-label="Project Filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="manager">Manager</button>
+        <button class="filter-btn" data-filter="coder">Coder</button>
+        <button class="filter-btn" data-filter="developer">Developer</button>
+        <button class="filter-btn" data-filter="designer">Designer</button>
+    </section>
+
+    <!-- Intro -->
+    <section id="intro" class="intro" data-aos="zoom-in">
+      <h1>Meet Our Team</h1>
+      <p>A bunch of young web developers aiming to revolutionize the field</p>
+    </section>
+
+    <!-- Team Members -->
+    <section class="member-grid">
+      <article class="person" data-category="manager" data-name="Waleed" data-role="Manager" data-bio="Waleed leads the team with strategic direction and ensures smooth coordination across all roles." data-aos="fade-up">
+        <figure>
+          <img class="pfp" src="img/pp.png" alt="Waleed - Manager">
+          <figcaption>
+            <h3>Waleed</h3>
+            <h4>Manager</h4>
+          </figcaption>
+        </figure>
+        <a href="#"><img class="link" src="img/link.svg" alt="External Link"></a>
+      </article>
+
+      <article class="person" data-category="coder" data-name="Haider" data-role="Coder" data-bio="Haider specializes in writing clean, efficient code and handles backend logic and integrations." data-aos="fade-up" data-aos-delay="100">
+        <figure>
+          <img class="pfp" src="img/pp.png" alt="Haider - Coder">
+          <figcaption>
+            <h3>Haider</h3>
+            <h4>Coder</h4>
+          </figcaption>
+        </figure>
+        <a href="#"><img class="link" src="img/link.svg" alt="External Link"></a>
+      </article>
+
+      <article class="person" data-category="developer" data-name="Rafay" data-role="Developer" data-bio="Rafay is a passionate developer who builds robust frontend features and interactive web experiences." data-aos="fade-up" data-aos-delay="200">
+        <figure>
+          <img class="pfp" src="img/pp.png" alt="Rafay - Developer">
+          <figcaption>
+            <h3>Rafay</h3>
+            <h4>Developer</h4>
+          </figcaption>
+        </figure>
+        <a href="#"><img class="link" src="img/link.svg" alt="External Link"></a>
+      </article>
+
+      <article class="person" data-category="designer" data-name="Aun" data-role="Designer" data-bio="Aun crafts intuitive and appealing user interfaces, ensuring a visually cohesive brand experience." data-aos="fade-up" data-aos-delay="300">
+        <figure>
+          <img class="pfp" src="img/pp.png" alt="Aun - Designer">
+          <figcaption>
+            <h3>Aun</h3>
+            <h4>Designer</h4>
+          </figcaption>
+        </figure>
+        <a href="#"><img class="link" src="img/link.svg" alt="External Link"></a>
+      </article>
+
+      <article class="person" data-category="coder" data-name="Adeel" data-role="Coder" data-bio="Adeel is a detail-oriented coder who focuses on optimizing algorithms and ensuring code quality across projects." data-aos="fade-up" data-aos-delay="400">
+        <figure>
+          <img class="pfp" src="img/pp.png" alt="Adeel - Coder">
+          <figcaption>
+            <h3>Adeel</h3>
+            <h4>Coder</h4>
+          </figcaption>
+        </figure>
+        <a href="#"><img class="link" src="img/link.svg" alt="External Link"></a>
+      </article>
+
+      <article class="person" data-category="developer" data-name="Zara" data-role="Developer" data-bio="Zara is a creative developer who designs smooth user interfaces and brings ideas to life with modern frontend tools." data-aos="fade-up" data-aos-delay="500">
+        <figure>
+          <img class="pfp" src="img/pp.png" alt="Zara - Developer">
+          <figcaption>
+            <h3>Zara</h3>
+            <h4>Developer</h4>
+          </figcaption>
+        </figure>
+        <a href="#"><img class="link" src="img/link.svg" alt="External Link"></a>
+      </article>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <aside id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content" data-aos="zoom-in">
+      <button class="close" aria-label="Close Modal">&times;</button>
+      <img id="modal-img" src="img/pp.png" alt="Profile Picture">
+      <h3 id="modal-name"></h3>
+      <h4 id="modal-role"></h4>
+      <p id="modal-bio"></p>
+    </div>
+  </aside>
+
+  <!-- Dark/Light Mode Toggle -->
+  <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
